@@ -1,0 +1,10 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.local
+chromadb/
+.pytest_cache/
+node_modules/
+dist/
